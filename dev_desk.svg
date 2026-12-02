@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="330" viewBox="0 0 440 330">
+<defs>
+  <linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151b2e"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#6366f1" stop-opacity=".45"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+  <linearGradient id="barg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <linearGradient id="hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4c1d95"/></linearGradient>
+  <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f3556"/><stop offset="1" stop-color="#2a2340"/></linearGradient>
+</defs>
+<style>
+  @keyframes t0{0%,5.0%{transform:scaleX(0)}10.6%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(0)}}.t0{animation:t0 8.0s linear infinite}@keyframes t1{0%,11.9%{transform:scaleX(0)}17.5%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(0)}}.t1{animation:t1 8.0s linear infinite}@keyframes t2{0%,18.8%{transform:scaleX(0)}24.4%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(0)}}.t2{animation:t2 8.0s linear infinite}@keyframes t3{0%,25.6%{transform:scaleX(0)}31.3%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(0)}}.t3{animation:t3 8.0s linear infinite}@keyframes t4{0%,32.5%{transform:scaleX(0)}38.1%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(0)}}.t4{animation:t4 8.0s linear infinite}@keyframes t5{0%,39.4%{transform:scaleX(0)}45.0%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(0)}}.t5{animation:t5 8.0s linear infinite}@keyframes t6{0%,46.2%{transform:scaleX(0)}51.9%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(0)}}.t6{animation:t6 8.0s linear infinite}@keyframes t7{0%,53.1%{transform:scaleX(0)}58.8%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(0)}}.t7{animation:t7 8.0s linear infinite}@keyframes t8{0%,60.0%{transform:scaleX(0)}65.6%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(0)}}.t8{animation:t8 8.0s linear infinite}@keyframes t9{0%,66.9%{transform:scaleX(0)}72.5%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(0)}}.t9{animation:t9 8.0s linear infinite}
+  .code rect{} .line{transform-box:fill-box;transform-origin:left center}
+  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+  .cursor{animation:blink 1s steps(1) infinite}
+  @keyframes grow{0%{transform:scaleY(.2)}50%{transform:scaleY(1)}100%{transform:scaleY(.2)}}
+  .bar{transform-box:fill-box;transform-origin:bottom;animation:grow 2.4s ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+  .star{animation:tw 2.6s ease-in-out infinite}
+  @keyframes steam{0%{opacity:0;transform:translateY(6px)}30%{opacity:.7}100%{opacity:0;transform:translateY(-16px)}}
+  .steam{animation:steam 2.8s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0) rotate(0deg)}25%{transform:translateY(1.5px) rotate(-2deg)}75%{transform:translateY(1.5px) rotate(2deg)}}
+  .head{transform-box:fill-box;transform-origin:50% 90%;animation:bob 1.6s ease-in-out infinite}
+  @keyframes typeL{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+  .elbowL{animation:typeL .32s ease-in-out infinite}
+  .elbowR{animation:typeL .32s ease-in-out infinite;animation-delay:.16s}
+  @keyframes pulse{0%,100%{opacity:.75}50%{opacity:1}}
+  .glow{animation:pulse 3s ease-in-out infinite}
+  @keyframes led{0%,100%{fill:#22d3ee}50%{fill:#a78bfa}}
+  .led{animation:led 2s ease-in-out infinite}
+</style>
+
+<!-- room -->
+<rect width="440" height="330" rx="20" fill="url(#room)"/>
+
+<!-- window with moon + stars -->
+<rect x="34" y="36" width="90" height="72" rx="6" fill="#0b1222" stroke="#2b3654" stroke-width="3"/>
+<line x1="79" y1="36" x2="79" y2="108" stroke="#2b3654" stroke-width="2"/>
+<line x1="34" y1="72" x2="124" y2="72" stroke="#2b3654" stroke-width="2"/>
+<circle cx="104" cy="54" r="9" fill="#fef3c7"/><circle cx="108" cy="51" r="8" fill="#0b1222"/>
+<circle class="star" cx="41.4" cy="87.7" r="1.0" fill="#e0e7ff" style="animation-delay:1.74s"/><circle class="star" cx="40.7" cy="44.7" r="0.8" fill="#e0e7ff" style="animation-delay:2.87s"/><circle class="star" cx="55.3" cy="85.8" r="1.4" fill="#e0e7ff" style="animation-delay:2.83s"/><circle class="star" cx="66.9" cy="62.6" r="1.1" fill="#e0e7ff" style="animation-delay:2.33s"/><circle class="star" cx="48.4" cy="85.4" r="1.3" fill="#e0e7ff" style="animation-delay:2.58s"/><circle class="star" cx="42.9" cy="96.9" r="0.8" fill="#e0e7ff" style="animation-delay:1.02s"/><circle class="star" cx="87.6" cy="95.2" r="1.0" fill="#e0e7ff" style="animation-delay:2.77s"/><circle class="star" cx="82.5" cy="60.1" r="1.0" fill="#e0e7ff" style="animation-delay:0.53s"/><circle class="star" cx="46.1" cy="50.6" r="1.3" fill="#e0e7ff" style="animation-delay:2.99s"/><circle class="star" cx="52.6" cy="44.8" r="1.5" fill="#e0e7ff" style="animation-delay:1.60s"/><circle class="star" cx="71.7" cy="55.8" r="1.2" fill="#e0e7ff" style="animation-delay:2.48s"/><circle class="star" cx="75.5" cy="66.5" r="0.7" fill="#e0e7ff" style="animation-delay:2.75s"/><circle class="star" cx="42.6" cy="70.6" r="1.4" fill="#e0e7ff" style="animation-delay:0.39s"/><circle class="star" cx="97.1" cy="97.1" r="1.2" fill="#e0e7ff" style="animation-delay:2.36s"/>
+
+<!-- shelf with books + plant -->
+<rect x="330" y="70" width="84" height="5" rx="2" fill="#3f3556"/>
+<rect x="336" y="44" width="9" height="26" rx="1.5" fill="#7c3aed"/>
+<rect x="347" y="48" width="8" height="22" rx="1.5" fill="#22d3ee"/>
+<rect x="357" y="40" width="10" height="30" rx="1.5" fill="#f472b6"/>
+<rect x="369" y="50" width="8" height="20" rx="1.5" fill="#facc15"/>
+<path d="M392 70 h16 l-3 -14 h-10 z" fill="#64748b"/>
+<path d="M400 56 q-10 -14 -2 -24 q4 10 2 24 M400 56 q10 -12 4 -24 q-6 10 -4 24" fill="#22c55e"/>
+
+<!-- monitor glow -->
+<ellipse class="glow" cx="220" cy="150" rx="170" ry="95" fill="url(#glow)"/>
+
+<!-- main monitor -->
+<rect x="100" y="94" width="148" height="104" rx="7" fill="#1e2538" stroke="#323d5c" stroke-width="2"/>
+<rect x="106" y="100" width="136" height="92" rx="4" fill="#0a0f1d"/>
+<circle cx="112" cy="104" r="1.6" fill="#f87171"/><circle cx="117" cy="104" r="1.6" fill="#fbbf24"/><circle cx="122" cy="104" r="1.6" fill="#34d399"/>
+<g class="code"><g class="line t0"><rect x="112" y="108" width="18" height="4" rx="2" fill="#93c5fd"/><rect x="134" y="108" width="21" height="4" rx="2" fill="#93c5fd"/><rect x="159" y="108" width="7" height="4" rx="2" fill="#7dd3fc"/></g><g class="line t1"><rect x="122" y="117" width="24" height="4" rx="2" fill="#c4b5fd"/><rect x="150" y="117" width="11" height="4" rx="2" fill="#c4b5fd"/><rect x="165" y="117" width="13" height="4" rx="2" fill="#f9a8d4"/><rect x="182" y="117" width="22" height="4" rx="2" fill="#c4b5fd"/></g><g class="line t2"><rect x="132" y="126" width="22" height="4" rx="2" fill="#fde68a"/><rect x="158" y="126" width="13" height="4" rx="2" fill="#fde68a"/><rect x="175" y="126" width="17" height="4" rx="2" fill="#7dd3fc"/><rect x="196" y="126" width="2" height="4" rx="2" fill="#86efac"/></g><g class="line t3"><rect x="132" y="135" width="18" height="4" rx="2" fill="#c4b5fd"/><rect x="154" y="135" width="22" height="4" rx="2" fill="#c4b5fd"/><rect x="180" y="135" width="12" height="4" rx="2" fill="#c4b5fd"/><rect x="196" y="135" width="24" height="4" rx="2" fill="#c4b5fd"/><rect x="224" y="135" width="6" height="4" rx="2" fill="#7dd3fc"/></g><g class="line t4"><rect x="122" y="144" width="10" height="4" rx="2" fill="#c4b5fd"/><rect x="136" y="144" width="16" height="4" rx="2" fill="#c4b5fd"/><rect x="156" y="144" width="14" height="4" rx="2" fill="#f9a8d4"/></g><g class="line t5"><rect x="112" y="153" width="20" height="4" rx="2" fill="#c4b5fd"/><rect x="136" y="153" width="2" height="4" rx="2" fill="#c4b5fd"/></g><g class="line t6"><rect x="112" y="162" width="16" height="4" rx="2" fill="#86efac"/><rect x="132" y="162" width="19" height="4" rx="2" fill="#7dd3fc"/><rect x="155" y="162" width="21" height="4" rx="2" fill="#86efac"/><rect x="180" y="162" width="4" height="4" rx="2" fill="#c4b5fd"/></g><g class="line t7"><rect x="122" y="171" width="18" height="4" rx="2" fill="#7dd3fc"/><rect x="144" y="171" width="20" height="4" rx="2" fill="#f9a8d4"/><rect x="168" y="171" width="10" height="4" rx="2" fill="#fde68a"/><rect x="182" y="171" width="20" height="4" rx="2" fill="#7dd3fc"/><rect x="206" y="171" width="6" height="4" rx="2" fill="#f9a8d4"/></g><g class="line t8"><rect x="132" y="180" width="19" height="4" rx="2" fill="#86efac"/><rect x="155" y="180" width="20" height="4" rx="2" fill="#c4b5fd"/><rect x="179" y="180" width="11" height="4" rx="2" fill="#86efac"/></g><g class="line t9"><rect x="122" y="189" width="15" height="4" rx="2" fill="#7dd3fc"/><rect x="141" y="189" width="18" height="4" rx="2" fill="#7dd3fc"/><rect x="163" y="189" width="1" height="4" rx="2" fill="#86efac"/></g></g>
+<rect class="cursor" x="112" y="198" width="0" height="0"/>
+<rect x="166" y="198" width="16" height="16" fill="#323d5c"/><rect x="148" y="212" width="52" height="6" rx="3" fill="#323d5c"/>
+
+<!-- side monitor: training chart -->
+<rect x="252" y="112" width="112" height="82" rx="7" fill="#1e2538" stroke="#323d5c" stroke-width="2"/>
+<rect x="257" y="117" width="102" height="72" rx="4" fill="#0a0f1d"/>
+<rect x="262" y="122" width="34" height="4" rx="2" fill="#c4b5fd"/>
+<rect class="cursor" x="300" y="121" width="5" height="6" fill="#22d3ee"/>
+<rect class="bar" x="262" y="158" width="9" height="20" rx="2" fill="url(#barg)" style="animation-delay:0.0s"/><rect class="bar" x="277" y="150" width="9" height="28" rx="2" fill="url(#barg)" style="animation-delay:0.25s"/><rect class="bar" x="292" y="154" width="9" height="24" rx="2" fill="url(#barg)" style="animation-delay:0.5s"/><rect class="bar" x="307" y="142" width="9" height="36" rx="2" fill="url(#barg)" style="animation-delay:0.75s"/><rect class="bar" x="322" y="134" width="9" height="44" rx="2" fill="url(#barg)" style="animation-delay:1.0s"/><rect class="bar" x="337" y="126" width="9" height="52" rx="2" fill="url(#barg)" style="animation-delay:1.25s"/>
+<rect x="301" y="194" width="14" height="16" fill="#323d5c"/><rect x="288" y="208" width="40" height="6" rx="3" fill="#323d5c"/>
+
+<!-- desk -->
+<rect x="22" y="214" width="396" height="16" rx="4" fill="url(#desk)"/>
+<rect x="40" y="230" width="10" height="80" fill="#2a2340"/><rect x="390" y="230" width="10" height="80" fill="#2a2340"/>
+
+<!-- coffee mug + steam -->
+<rect x="56" y="192" width="20" height="22" rx="4" fill="#e2e8f0"/>
+<path d="M76 198 q9 0 9 7 q0 7 -9 7" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+<rect x="56" y="192" width="20" height="5" rx="2" fill="#7c2d12"/>
+<path class="steam" d="M62 186 q-4 -6 0 -12 q4 -6 0 -12" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<path class="steam" style="animation-delay:1.3s" d="M70 186 q4 -6 0 -12 q-4 -6 0 -12" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+
+<!-- PC tower with LED -->
+<rect x="372" y="160" width="30" height="54" rx="4" fill="#1e2538" stroke="#323d5c" stroke-width="2"/>
+<rect class="led" x="380" y="170" width="14" height="3" rx="1.5" fill="#22d3ee"/>
+<circle cx="387" cy="196" r="7" fill="none" stroke="#323d5c" stroke-width="2"/>
+
+<!-- developer (seen from behind) -->
+<g>
+  <path class="elbowL" d="M196 290 Q178 262 200 228" fill="none" stroke="#5b21b6" stroke-width="15" stroke-linecap="round"/>
+  <path class="elbowR" d="M268 290 Q286 262 264 228" fill="none" stroke="#5b21b6" stroke-width="15" stroke-linecap="round"/>
+  <path d="M184 330 C184 270 196 240 232 236 C268 240 280 270 280 330 Z" fill="url(#hood)"/>
+  <path d="M206 244 C214 262 250 262 258 244 C250 252 214 252 206 244 Z" fill="#4c1d95"/>
+  <rect x="223" y="222" width="18" height="16" rx="6" fill="#c08457"/>
+  <g class="head">
+    <ellipse cx="232" cy="204" rx="25" ry="27" fill="#1f1a2e"/>
+    <path d="M208 196 q6 -26 26 -26 q22 0 26 24 q-12 -12 -26 -12 q-16 0 -26 14z" fill="#2d2440"/>
+    <path d="M205 204 a27 27 0 0 1 54 0" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linecap="round"/>
+    <rect x="200" y="200" width="9" height="16" rx="4" fill="#0e7490"/>
+    <rect x="255" y="200" width="9" height="16" rx="4" fill="#0e7490"/>
+  </g>
+</g>
+</svg>
